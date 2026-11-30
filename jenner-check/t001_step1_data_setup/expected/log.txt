@@ -1,0 +1,201 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2          libname ha '.';
+NOTE: Library HA assigned path=..
+3
+4          /* small stand-in for ha.dementia_full_data (the real file is not in the repo): 60 patients, Hong Kong style DIAG_CD + V11_A..V24_A columns */
+5          data ha.dementia_full_data;
+6            length patid 8 sex $1 DIAG_CD V11_A V12_A V13_A V14_A V15_A V16_A V17_A V18_A V19_A V20_A V21_A V22_A V23_A V24_A $6;
+7            format dob entry_date exit_date date9.;
+8            array dg{15} DIAG_CD V11_A V12_A V13_A V14_A V15_A V16_A V17_A V18_A V19_A V20_A V21_A V22_A V23_A V24_A;
+9            do patid = 1 to 60;
+10             sex = ifc(mod(patid,3)=0,'M','F');
+11             dob = mdy(1 + mod(patid,12), 1 + mod(patid*7,27), 1920 + mod(patid*5,25));
+12             entry_date = mdy(1 + mod(patid*5,12), 1 + mod(patid*3,27), 2001 + mod(patid,9));
+13             exit_date = entry_date + 120 + mod(patid*97,1500);
+14             if exit_date > '31DEC2010'd then exit_date = '31DEC2010'd;
+15             vital_d = (mod(patid,4) ne 0) and (exit_date < '31DEC2010'd);
+16             do i = 1 to 15; dg{i} = ''; end;
+17             k = mod(patid,6);
+18             if k in (0,1,2) then DIAG_CD = '331.0';
+19             else if k = 3 then DIAG_CD = '290.4';
+20             else if k = 4 then do; DIAG_CD = '401.9'; V11_A = '331.82'; end;
+21             else do; DIAG_CD = '331.0'; V12_A = '290.4'; end;
+22             output;
+23           end;
+24           drop i k;
+25         run;
+NOTE: DATA HA.DEMENTIA_FULL_DATA
+
+
+NOTE: The data set HA.DEMENTIA_FULL_DATA has 60 observations and 21 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+26
+27
+28         /* Read first: If your dataset include both dementia and non-dementia patients, please refer to "STEP 0 Data preparation.sas" first to prepare your dataset */
+29         /* Last updated 09/06/2020 */
+30
+31         /********************************************************************************/
+32         /********************************************************************************/
+33         /* 																				*/
+34         /*	Global trends of survival of people with clinical diagnosis of dementia     */
+35         /*																				*/
+36         /*           STEP 1:	 DATA SETUP											    */
+37         /*		     STEP 2:	 ESIMATE SURVIVAL            							*/
+38         /*		     STEP 3:  CALCULATE STANDARD MORTATLITY RATIO (SMR)                 */
+39         /* 																				*/
+40         /********************************************************************************/
+41         /********************************************************************************/
+42
+43         ********************************************************************************************************************************************************************************************************
+44
+45         /****************************************************************/
+46         /*																*/
+47         /* 				STEP 1:	DATA SETUP			                	*/
+48         /*																*/
+49         /****************************************************************/;
+50
+51         libname ha '.';   * Attention: input your own path;
+NOTE: Library HA assigned path=..
+52         %LET study_end = '31DEC2010'd; * Attention: enter the last day of study here;
+53
+54         ******************************************************************* *;
+55         **             ICD9 IDENTIFY DEMENTIA CASES                         **
+56         **               290 Dementias                                     **
+57         **             (290.4 Vascular dementia)                           **
+58         **             294.1 Dementia in conditions classified elsewhere   **
+59         **             294.2 Dementia, unspecified                         **
+60         **             331.0 Alzheimer's disease                           **
+61         **             331.1 Frontotemporal dementia                       **
+62         **             331.82 Dementia with lewy bodies                    **
+63         *********************************************************************;
+64
+65         ******************************************************************* *;
+66         **             ICD10 IDENTIFY DEMENTIA CASES                       **
+67         **             Alzheimer's disease        G30, F00                 **
+68         **             Vascular dementia          F01                      **
+69         **             Dementia with lewy bodies  G31.83                   **
+70         **             Dementia of any kind       F00, F01, F02, F03,      **
+71         **                                        G30, G31.1, G31.83       **
+72         *********************************************************************;
+73
+74         /* Step 1.0 Recode dementia by three major types */
+75         /* Step 1.0 Recode dementia by three major types */;
+76
+77         %let alzheimer = %str('331.0');  * Attention: need to adjust;
+78         %let vascular = %str('290.4');   * Attention: need to adjust;
+79         %let Lewy = %str('331.82');      * Attention: need to adjust;
+80
+81         data ha.final;
+82           set ha.dementia_full_data;
+83           array diag{15} DIAG_CD V11_A V12_A V13_A V14_A V15_A V16_A V17_A V18_A V19_A V20_A V21_A V22_A V23_A V24_A;   * Attention: this is Hong Kong specfic. Please adjust according to your own data structure;
+84           ad = 0;
+85           do _n_ = 1 to 15 until(ad = 1);
+86            if diag{_n_} in: (&alzheimer) then ad = 1;
+87           end;
+88           vad = 0;
+89           do _n_ = 1 to 15 until(vad = 1);
+90            if diag{_n_} in: (&vascular) then vad = 1;
+91           end;
+92           ld = 0;
+93           do _n_ = 1 to 15 until(ld = 1);
+94            if diag{_n_} in: (&Lewy) then ld = 1;
+95           end;
+96           diag_sum = ad + vad + ld;
+97           run;
+NOTE: DATA HA.FINAL
+
+
+NOTE: There were 60 observations read from the data set HA.DEMENTIA_FULL_DATA.
+NOTE: The data set HA.FINAL has 60 observations and 25 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+98
+99         ****************************************************************** *;
+100        **                 SPECIFY TYPES OF DEMENTIA                       **
+101        **                                                                 **
+102        **             type = 0 all other types of dementia                **
+103        **             type = 1 331.0 Alzheimer's disease only             **
+104        **             type = 2 290.4 Vascular dementia only               **
+105        **             type = 3 331.82 Dementia with lewy bodies only      **
+106        **                                                                 **
+107        *********************************************************************;
+108
+109
+110        data ha.hk_dementia;
+111          set ha.final;
+112          type = "all others";
+113          if (ad = 1) and (vad = 0) and (ld = 0) then type = "AD";
+114          if (ad = 0) and (vad = 1) and (ld = 0) then type = "VaD";
+115          if (ad = 0) and (vad = 0) and (ld = 1) then type = "LBD";
+116          keep patid sex dob type entry_date exit_date vital_d;
+117        run;
+NOTE: DATA HA.HK_DEMENTIA
+
+
+NOTE: There were 60 observations read from the data set HA.FINAL.
+NOTE: The data set HA.HK_DEMENTIA has 60 observations and 7 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+118
+119        /* Main analysis start from here */
+120
+121        /* Step 1.1 Case identification - apply exclusion criteria and document number of cases removed from the study */
+122        /* Step 1.1 Case identification - apply exclusion criteria and document number of cases removed from the study */
+123
+124        /* Prepare the main dataset "mydementia" for the main analysis */
+125        /* Recode variables for applying exclusion criteria*/
+126
+127        data ha.mydementia_total;
+128          set ha.hk_dementia;
+129          lenfol = exit_date - entry_date;
+130          enter_year = year(entry_date);
+131          enter_age = enter_year - year(dob);
+132          survival_year = year(exit_date) - year(entry_date);
+133          age_group = "60-64";
+134           if (enter_age >=65) and (enter_age < 70) then age_group = "65-69";
+135           if (enter_age >=70) and (enter_age < 75) then age_group = "70-74";
+136           if (enter_age >=75) and (enter_age < 80) then age_group = "75-79";
+137           if (enter_age >=80) and (enter_age < 85) then age_group = "80-84";
+138           if (enter_age >=85) then age_group = "85+";
+139          /* add flag on cases to be excluded */
+140          exclude = 0;
+141           if entry_date =< input('31DEC2000', date9.) then exclude = 1; * Attention: need to adjust the date;
+142        run;
+NOTE: DATA HA.MYDEMENTIA_TOTAL
+
+
+NOTE: There were 60 observations read from the data set HA.HK_DEMENTIA.
+NOTE: The data set HA.MYDEMENTIA_TOTAL has 60 observations and 13 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+143
+144        /* Document number of cases to be excluded */
+145        proc freq data = ha.mydementia_total;
+146          tables exclude;
+147        run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+148
+149        /*Exclude patients who had dementia diagnosis in the first year of country-specific study period.
+150        This is done to exclude possible prevalent cases with dementia
+151        i.e. to ensure that we are including incident cases with dementia who were diagnosed first time during the study period.
+152        Countries that have already ensured that they have incident cases with dementia can skip this exclusion criteria*/
+153        /* Exclude patients who were younger than 60 at entering; */
+154        data ha.mydementia;
+155          set ha.mydementia_total;
+156           if exclude = 0 & enter_age >=60;  * Attention: this is only for countries that cannot accurately identify the first diagnosis of dementia;
+157        run;
+NOTE: DATA HA.MYDEMENTIA
+
+
+NOTE: There were 60 observations read from the data set HA.MYDEMENTIA_TOTAL.
+NOTE: The data set HA.MYDEMENTIA has 60 observations and 13 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

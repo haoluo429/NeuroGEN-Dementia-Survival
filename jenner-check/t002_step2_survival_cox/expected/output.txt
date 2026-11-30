@@ -1,0 +1,978 @@
+                                                   The Jenner System               08:03 Monday, November 30, 2026     1
+
+                                                   The FREQ Procedure
+
+                                                                 Cumulative    Cumulative
+                            exclude    Frequency    Percent     Frequency      Percent
+                            ----------------------------------------------------------------
+                            0                 60    100.00           60       100.00
+
+                                                   The Jenner System               08:03 Monday, November 30, 2026     2
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  enter_age
+
+                                                        Moments
+
+                            N                          60    Sum Weights                 60
+                            Mean                    74.95    Sum Observations          4497
+                            Std Deviation      7.56760491    Variance            57.2686441
+                            Skewness           -0.0206399    Kurtosis            -0.9737904
+                            Uncorrected SS         340429    Corrected SS           3378.85
+                            Coeff Variation    10.0968711    Std Error Mean      0.97697359
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     74.95000     Std Deviation            7.56760
+                                 Median   74.50000     Variance                57.26864
+                                 Mode     74.00000     Range                   28.00000
+                                                       Interquartile Range     12.50000
+
+     Note: The mode displayed is the smallest of 3 modes with a count of 4.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  76.71651    Pr > |t|    <.0001
+                                    Sign           M        30    Pr >= |M|   <.0001
+                                    Signed Rank    S       915    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max        89.0
+                                                99%             89.0
+                                                95%             87.0
+                                                90%             85.5
+                                                75% Q3          81.5
+                                                50% Median      74.5
+                                                25% Q1          69.0
+                                                10%             65.0
+                                                5%              62.5
+                                                1%              61.0
+                                                0% Min          61.0
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                               61        54        86        50
+                                               61         9        87        15
+                                               62        19        87        60
+                                               63        29        88        25
+                                               64        39        89        35
+
+
+                                                   The Jenner System               08:03 Monday, November 30, 2026     3
+
+                                                   The FREQ Procedure
+
+                                                                  Cumulative    Cumulative
+                          type          Frequency    Percent     Frequency      Percent
+                          -------------------------------------------------------------------
+                          AD                   30     50.00           30        50.00
+                          LBD                  10     16.67           40        66.67
+                          VaD                  10     16.67           50        83.33
+                          all others           10     16.67           60       100.00
+
+                                                               Cumulative    Cumulative
+                              sex    Frequency    Percent     Frequency      Percent
+                              ------------------------------------------------------------
+                              F             40     66.67           40        66.67
+                              M             20     33.33           60       100.00
+
+                                                                  Cumulative    Cumulative
+                           age_group    Frequency    Percent     Frequency      Percent
+                           ------------------------------------------------------------------
+                           60-64                5      8.33            5         8.33
+                           65-69               12     20.00           17        28.33
+                           70-74               13     21.67           30        50.00
+                           75-79               12     20.00           42        70.00
+                           80-84               11     18.33           53        88.33
+                           85+                  7     11.67           60       100.00
+
+                                                                 Cumulative    Cumulative
+                            vital_d    Frequency    Percent     Frequency      Percent
+                            ----------------------------------------------------------------
+                            0                 22     36.67           22        36.67
+                            1                 38     63.33           60       100.00
+
+                                                   The Jenner System               08:03 Monday, November 30, 2026     4
+
+                                                   The FREQ Procedure
+
+                                            Table of enter_year by age_group
+
+                        enter_year     age_group
+
+                        Frequency|
+                        Percent  |
+                        Row Pct  |
+                        Col Pct  |60-64   |65-69   |70-74   |75-79   |80-84   |85+     |  Total
+                        ---------+--------+--------+--------+--------+--------+--------+
+                            2001 |      2 |      1 |      1 |      1 |      1 |      0 |      6
+                                 |   3.33 |   1.67 |   1.67 |   1.67 |   1.67 |   0.00 |  10.00
+                                 |  33.33 |  16.67 |  16.67 |  16.67 |  16.67 |   0.00 |
+                                 |  40.00 |   8.33 |   7.69 |   8.33 |   9.09 |   0.00 |
+                        ---------+--------+--------+--------+--------+--------+--------+
+                            2002 |      1 |      1 |      1 |      2 |      2 |      0 |      7
+                                 |   1.67 |   1.67 |   1.67 |   3.33 |   3.33 |   0.00 |  11.67
+                                 |  14.29 |  14.29 |  14.29 |  28.57 |  28.57 |   0.00 |
+                                 |  20.00 |   8.33 |   7.69 |  16.67 |  18.18 |   0.00 |
+                        ---------+--------+--------+--------+--------+--------+--------+
+                            2003 |      1 |      1 |      2 |      2 |      1 |      0 |      7
+                                 |   1.67 |   1.67 |   3.33 |   3.33 |   1.67 |   0.00 |  11.67
+                                 |  14.29 |  14.29 |  28.57 |  28.57 |  14.29 |   0.00 |
+                                 |  20.00 |   8.33 |  15.38 |  16.67 |   9.09 |   0.00 |
+                        ---------+--------+--------+--------+--------+--------+--------+
+                            2004 |      1 |      2 |      2 |      1 |      1 |      0 |      7
+                                 |   1.67 |   3.33 |   3.33 |   1.67 |   1.67 |   0.00 |  11.67
+                                 |  14.29 |  28.57 |  28.57 |  14.29 |  14.29 |   0.00 |
+                                 |  20.00 |  16.67 |  15.38 |   8.33 |   9.09 |   0.00 |
+                        ---------+--------+--------+--------+--------+--------+--------+
+                            2005 |      0 |      2 |      2 |      1 |      1 |      1 |      7
+                                 |   0.00 |   3.33 |   3.33 |   1.67 |   1.67 |   1.67 |  11.67
+                                 |   0.00 |  28.57 |  28.57 |  14.29 |  14.29 |  14.29 |
+                                 |   0.00 |  16.67 |  15.38 |   8.33 |   9.09 |  14.29 |
+                        ---------+--------+--------+--------+--------+--------+--------+
+                            2006 |      0 |      2 |      1 |      1 |      1 |      2 |      7
+                                 |   0.00 |   3.33 |   1.67 |   1.67 |   1.67 |   3.33 |  11.67
+                                 |   0.00 |  28.57 |  14.29 |  14.29 |  14.29 |  28.57 |
+                                 |   0.00 |  16.67 |   7.69 |   8.33 |   9.09 |  28.57 |
+                        ---------+--------+--------+--------+--------+--------+--------+
+                            2007 |      0 |      1 |      1 |      1 |      2 |      2 |      7
+                                 |   0.00 |   1.67 |   1.67 |   1.67 |   3.33 |   3.33 |  11.67
+                                 |   0.00 |  14.29 |  14.29 |  14.29 |  28.57 |  28.57 |
+                                 |   0.00 |   8.33 |   7.69 |   8.33 |  18.18 |  28.57 |
+                        ---------+--------+--------+--------+--------+--------+--------+
+                            2008 |      0 |      1 |      1 |      2 |      1 |      1 |      6
+                                 |   0.00 |   1.67 |   1.67 |   3.33 |   1.67 |   1.67 |  10.00
+                                 |   0.00 |  16.67 |  16.67 |  33.33 |  16.67 |  16.67 |
+                                 |   0.00 |   8.33 |   7.69 |  16.67 |   9.09 |  14.29 |
+                        ---------+--------+--------+--------+--------+--------+--------+
+                            2009 |      0 |      1 |      2 |      1 |      1 |      1 |      6
+                                 |   0.00 |   1.67 |   3.33 |   1.67 |   1.67 |   1.67 |  10.00
+                                 |   0.00 |  16.67 |  33.33 |  16.67 |  16.67 |  16.67 |
+                                 |   0.00 |   8.33 |  15.38 |   8.33 |   9.09 |  14.29 |
+                        ---------+--------+--------+--------+--------+--------+--------+
+                        Total           5       12       13       12       11        7       60
+                                     8.33    20.00    21.67    20.00    18.33    11.67   100.00
+
+
+                                                   The Jenner System               08:03 Monday, November 30, 2026     5
+
+                                                   The FREQ Procedure
+
+                                               Table of enter_year by sex
+
+                                          enter_year     sex
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |F       |M       |  Total
+                                          ---------+--------+--------+
+                                              2001 |      0 |      6 |      6
+                                                   |   0.00 |  10.00 |  10.00
+                                                   |   0.00 | 100.00 |
+                                                   |   0.00 |  30.00 |
+                                          ---------+--------+--------+
+                                              2002 |      7 |      0 |      7
+                                                   |  11.67 |   0.00 |  11.67
+                                                   | 100.00 |   0.00 |
+                                                   |  17.50 |   0.00 |
+                                          ---------+--------+--------+
+                                              2003 |      7 |      0 |      7
+                                                   |  11.67 |   0.00 |  11.67
+                                                   | 100.00 |   0.00 |
+                                                   |  17.50 |   0.00 |
+                                          ---------+--------+--------+
+                                              2004 |      0 |      7 |      7
+                                                   |   0.00 |  11.67 |  11.67
+                                                   |   0.00 | 100.00 |
+                                                   |   0.00 |  35.00 |
+                                          ---------+--------+--------+
+                                              2005 |      7 |      0 |      7
+                                                   |  11.67 |   0.00 |  11.67
+                                                   | 100.00 |   0.00 |
+                                                   |  17.50 |   0.00 |
+                                          ---------+--------+--------+
+                                              2006 |      7 |      0 |      7
+                                                   |  11.67 |   0.00 |  11.67
+                                                   | 100.00 |   0.00 |
+                                                   |  17.50 |   0.00 |
+                                          ---------+--------+--------+
+                                              2007 |      0 |      7 |      7
+                                                   |   0.00 |  11.67 |  11.67
+                                                   |   0.00 | 100.00 |
+                                                   |   0.00 |  35.00 |
+                                          ---------+--------+--------+
+                                              2008 |      6 |      0 |      6
+                                                   |  10.00 |   0.00 |  10.00
+                                                   | 100.00 |   0.00 |
+                                                   |  15.00 |   0.00 |
+                                          ---------+--------+--------+
+                                              2009 |      6 |      0 |      6
+                                                   |  10.00 |   0.00 |  10.00
+                                                   | 100.00 |   0.00 |
+                                                   |  15.00 |   0.00 |
+                                          ---------+--------+--------+
+                                          Total          40       20       60
+                                                      66.67    33.33   100.00
+
+
+                                                   The Jenner System               08:03 Monday, November 30, 2026     6
+
+                                                 The LIFETEST Procedure
+
+
+                                            Confidence Interval Information
+
+                          
+                                            ----------------  --------
+                                            Confidence Type   LOG     
+                                            Confidence Level  95%     
+                                            Confidence Band   HW      
+
+                                                   Quartile Estimates                        
+
+                                                                     95% Confidence Interval
+                               Percent  Point Estimate  Transform         [Lower       Upper)
+                           -----------  --------------  -----------  -----------  -----------
+                                    75        1381.000  LOGLOG          1194.000     1530.000
+                                    50        1090.000  LOGLOG           806.000     1239.000
+                                    25         657.000  LOGLOG           373.000      851.000
+
+                                                    Mean  Standard Error
+                                                --------  --------------
+                                                 984.637          62.598
+
+                                Summary of the Number of Censored and Uncensored Values
+
+                                   Total    Failed  Censored  Percent Censored
+                                --------  --------  --------  ----------------
+                                      60        38        22             36.67
+
+
+                                                   The Jenner System               08:03 Monday, November 30, 2026     7
+
+                                                 The LIFETEST Procedure
+
+
+                                            Confidence Interval Information
+
+                          
+                                            ----------------  --------
+                                            Confidence Type   LOG     
+                                            Confidence Level  95%     
+                                            Confidence Band   HW      
+
+                                                  Stratum 1: type = AD
+
+
+                                                   Quartile Estimates                        
+
+                                                                     95% Confidence Interval
+                               Percent  Point Estimate  Transform         [Lower       Upper)
+                           -----------  --------------  -----------  -----------  -----------
+                                    75        1478.000  LOGLOG          1194.000     1530.000
+                                    50         955.000  LOGLOG           702.000     1478.000
+                                    25         702.000  LOGLOG           314.000      858.000
+
+                                                    Mean  Standard Error
+                                                --------  --------------
+                                                 990.111          99.601
+
+                                                 Stratum 2: type = LBD
+
+
+                                                   Quartile Estimates                        
+
+                                                                     95% Confidence Interval
+                               Percent  Point Estimate  Transform         [Lower       Upper)
+                           -----------  --------------  -----------  -----------  -----------
+                                    75        1582.000  LOGLOG          1090.000     1582.000
+                                    50        1246.000  LOGLOG           418.000     1582.000
+                                    25         754.000  LOGLOG           418.000     1246.000
+
+                                                    Mean  Standard Error
+                                                --------  --------------
+                                                1176.667         163.334
+
+                                                 Stratum 3: type = VaD
+
+
+                                                   Quartile Estimates                        
+
+                                                                     95% Confidence Interval
+                               Percent  Point Estimate  Transform         [Lower       Upper)
+                           -----------  --------------  -----------  -----------  -----------
+                                    75        1239.000  LOGLOG           903.000     1485.000
+                                    50         948.000  LOGLOG           321.000     1239.000
+                                    25         567.000  LOGLOG           321.000      993.000
+
+                                                    Mean  Standard Error
+                                                --------  --------------
+                                                 921.000         134.579
+
+                                              Stratum 4: type = all others
+
+
+                                                   Quartile Estimates                        
+
+                                                                     95% Confidence Interval
+                               Percent  Point Estimate  Transform         [Lower       Upper)
+                           -----------  --------------  -----------  -----------  -----------
+                                    75        1343.000  LOGLOG           851.000     1433.000
+                                    50        1097.000  LOGLOG           179.000     1343.000
+                                    25         605.000  LOGLOG           179.000     1097.000
+
+                                                    Mean  Standard Error
+                                                --------  --------------
+                                                 924.594         150.848
+
+                                Summary of the Number of Censored and Uncensored Values       
+
+                           Stratum  type           Total    Failed  Censored  Percent Censored
+                          --------  ----------  --------  --------  --------  ----------------
+                                 1  AD                30        16        14             46.67
+                                 2  LBD               10         5         5             50.00
+                                 3  VaD               10         9         1             10.00
+                                 4  all others        10         8         2             20.00
+                             Total                    60        38        22             36.67
+
+                                                    Rank Statistics        
+
+                                             type        Log-Rank  Wilcoxon
+                                             ----------  --------  --------
+                                             AD           -0.4315   19.0000
+                                             LBD          -3.4057  -98.0000
+                                             VaD           1.6998   41.0000
+                                             all others    2.1373   38.0000
+
+                                     Covariance Matrix for the Log-Rank Statistics    
+
+                                  type              AD       LBD       VaD  all others
+                                  ----------  --------  --------  --------  ----------
+                                  AD            9.0164   -3.2596   -3.1774     -2.5794
+                                  LBD          -3.2596    5.7812   -1.4318     -1.0898
+                                  VaD          -3.1774   -1.4318    5.7760     -1.1668
+                                  all others   -2.5794   -1.0898   -1.1668      4.8361
+
+                                     Covariance Matrix for the Wilcoxon Statistics       
+
+                               type                AD         LBD         VaD  all others
+                               ----------  ----------  ----------  ----------  ----------
+                               AD          11256.0000  -3763.0000  -3950.0000  -3543.0000
+                               LBD         -3763.0000   6607.0000  -1504.0000  -1340.0000
+                               VaD         -3950.0000  -1504.0000   6862.0000  -1408.0000
+                               all others  -3543.0000  -1340.0000  -1408.0000   6291.0000
+
+                                              Test of Equality over Strata          
+
+                                    Test       Chi-Square        DF  Pr > Chi-Square
+                                    ---------  ----------  --------  ---------------
+                                    Log-Rank       2.8395         3           0.4170
+                                    Wilcoxon       1.6025         3           0.6588
+                                    -2Log(LR)      1.5389         3           0.6733
+
+
+                                                   The Jenner System               08:03 Monday, November 30, 2026     8
+
+                                                 The LIFETEST Procedure
+
+
+                                            Confidence Interval Information
+
+                          
+                                            ----------------  --------
+                                            Confidence Type   LOG     
+                                            Confidence Level  95%     
+                                            Confidence Band   HW      
+
+                                                   Stratum 1: sex = F
+
+
+                                                   Quartile Estimates                        
+
+                                                                     95% Confidence Interval
+                               Percent  Point Estimate  Transform         [Lower       Upper)
+                           -----------  --------------  -----------  -----------  -----------
+                                    75        1381.000  LOGLOG          1097.000     1478.000
+                                    50        1090.000  LOGLOG           754.000     1343.000
+                                    25         605.000  LOGLOG           269.000      851.000
+
+                                                    Mean  Standard Error
+                                                --------  --------------
+                                                 961.295          80.095
+
+                                                   Stratum 2: sex = M
+
+
+                                                   Quartile Estimates                        
+
+                                                                     95% Confidence Interval
+                               Percent  Point Estimate  Transform         [Lower       Upper)
+                           -----------  --------------  -----------  -----------  -----------
+                                    75        1485.000  LOGLOG          1149.000     1530.000
+                                    50        1149.000  LOGLOG           657.000     1485.000
+                                    25         657.000  LOGLOG           321.000      993.000
+
+                                                    Mean  Standard Error
+                                                --------  --------------
+                                                1022.500         101.739
+
+                                Summary of the Number of Censored and Uncensored Values      
+
+                            Stratum  sex          Total    Failed  Censored  Percent Censored
+                           --------  --------  --------  --------  --------  ----------------
+                                  1  F               40        24        16             40.00
+                                  2  M               20        14         6             30.00
+                              Total                  60        38        22             36.67
+
+                                                    Rank Statistics       
+
+                                              sex       Log-Rank  Wilcoxon
+                                              --------  --------  --------
+                                              F           1.4759   48.0000
+                                              M          -1.4759  -48.0000
+
+                                     Covariance Matrix for the Log-Rank Statistics
+
+                                     sex              F         M
+                                     --------  --------  --------
+                                     F           8.8353   -8.8353
+                                     M          -8.8353    8.8353
+
+                                     Covariance Matrix for the Wilcoxon Statistics
+
+                                     sex                 F            M
+                                     --------  -----------  -----------
+                                     F          10517.0000  -10517.0000
+                                     M         -10517.0000   10517.0000
+
+                                              Test of Equality over Strata          
+
+                                    Test       Chi-Square        DF  Pr > Chi-Square
+                                    ---------  ----------  --------  ---------------
+                                    Log-Rank       0.2465         1           0.6195
+                                    Wilcoxon       0.2191         1           0.6397
+                                    -2Log(LR)      0.0171         1           0.8958
+
+
+                                                   The Jenner System               08:03 Monday, November 30, 2026     9
+
+                                                 The LIFETEST Procedure
+
+
+                                            Confidence Interval Information
+
+                          
+                                            ----------------  --------
+                                            Confidence Type   LOG     
+                                            Confidence Level  95%     
+                                            Confidence Band   HW      
+
+                                              Stratum 1: age_group = 60-64
+
+
+                                                   Quartile Estimates                        
+
+                                                                     95% Confidence Interval
+                               Percent  Point Estimate  Transform         [Lower       Upper)
+                           -----------  --------------  -----------  -----------  -----------
+                                    75         993.000  LOGLOG           463.000     1433.000
+                                    50         903.000  LOGLOG           463.000     1433.000
+                                    25         858.000  LOGLOG           463.000      993.000
+
+                                                    Mean  Standard Error
+                                                --------  --------------
+                                                 930.000         155.077
+
+                                              Stratum 2: age_group = 65-69
+
+
+                                                   Quartile Estimates                        
+
+                                                                     95% Confidence Interval
+                               Percent  Point Estimate  Transform         [Lower       Upper)
+                           -----------  --------------  -----------  -----------  -----------
+                                    75        1478.000  LOGLOG           806.000     1478.000
+                                    50        1343.000  LOGLOG           373.000     1478.000
+                                    25         411.000  LOGLOG           366.000     1343.000
+
+                                                    Mean  Standard Error
+                                                --------  --------------
+                                                 963.200         161.268
+
+                                              Stratum 3: age_group = 70-74
+
+
+                                                   Quartile Estimates                        
+
+                                                                     95% Confidence Interval
+                               Percent  Point Estimate  Transform         [Lower       Upper)
+                           -----------  --------------  -----------  -----------  -----------
+                                    75        1246.000  LOGLOG           851.000     1381.000
+                                    50        1149.000  LOGLOG           321.000     1381.000
+                                    25         709.000  LOGLOG           179.000     1149.000
+
+                                                    Mean  Standard Error
+                                                --------  --------------
+                                                 943.753         129.705
+
+                                              Stratum 4: age_group = 75-79
+
+
+                                                   Quartile Estimates                        
+
+                                                                     95% Confidence Interval
+                               Percent  Point Estimate  Transform         [Lower       Upper)
+                           -----------  --------------  -----------  -----------  -----------
+                                    75        1194.000  LOGLOG           754.000     1582.000
+                                    50        1187.000  LOGLOG           269.000     1582.000
+                                    25         657.000  LOGLOG           217.000     1187.000
+
+                                                    Mean  Standard Error
+                                                --------  --------------
+                                                 982.231         160.669
+
+                                              Stratum 5: age_group = 80-84
+
+
+                                                   Quartile Estimates                        
+
+                                                                     95% Confidence Interval
+                               Percent  Point Estimate  Transform         [Lower       Upper)
+                           -----------  --------------  -----------  -----------  -----------
+                                    75        1485.000  LOGLOG           702.000     1530.000
+                                    50        1090.000  LOGLOG           567.000     1485.000
+                                    25         702.000  LOGLOG           127.000     1090.000
+
+                                                    Mean  Standard Error
+                                                --------  --------------
+                                                 975.961         150.464
+
+                                               Stratum 6: age_group = 85+
+
+
+                                                   Quartile Estimates                        
+
+                                                                     95% Confidence Interval
+                               Percent  Point Estimate  Transform         [Lower       Upper)
+                           -----------  --------------  -----------  -----------  -----------
+                                    75               .  LOGLOG           605.000            .
+                                    50               .  LOGLOG           470.000            .
+                                    25         605.000  LOGLOG           470.000            .
+
+                                                    Mean  Standard Error
+                                                --------  --------------
+                                                 585.714          25.251
+
+  NOTE: The mean survival time and its standard error were underestimated because the largest observation was censored
+  and the estimation was restricted to the largest event time.                                                        
+
+                                Summary of the Number of Censored and Uncensored Values      
+
+                           Stratum  age_group     Total    Failed  Censored  Percent Censored
+                          --------  ---------  --------  --------  --------  ----------------
+                                 1  60-64             5         5         0              0.00
+                                 2  65-69            12         7         5             41.67
+                                 3  70-74            13         9         4             30.77
+                                 4  75-79            12         7         5             41.67
+                                 5  80-84            11         8         3             27.27
+                                 6  85+               7         2         5             71.43
+                             Total                   60        38        22             36.67
+
+                                                    Rank Statistics       
+
+                                             age_group  Log-Rank  Wilcoxon
+                                             ---------  --------  --------
+                                             60-64        1.5102   12.0000
+                                             65-69        0.6400   35.0000
+                                             70-74        1.4631   23.0000
+                                             75-79       -1.0084   -1.0000
+                                             80-84        0.1441   -2.0000
+                                             85+         -2.7489  -67.0000
+
+                                     Covariance Matrix for the Log-Rank Statistics            
+
+                         age_group     60-64     65-69     70-74     75-79     80-84       85+
+                         ---------  --------  --------  --------  --------  --------  --------
+                         60-64        3.1064   -0.6149   -0.7382   -0.6049   -0.6544   -0.4940
+                         65-69       -0.6149    5.1664   -1.3594   -1.1095   -1.2245   -0.8582
+                         70-74       -0.7382   -1.3594    5.7613   -1.3179   -1.3139   -1.0320
+                         75-79       -0.6049   -1.1095   -1.3179    5.5117   -1.6664   -0.8131
+                         80-84       -0.6544   -1.2245   -1.3139   -1.6664    5.7330   -0.8739
+                         85+         -0.4940   -0.8582   -1.0320   -0.8131   -0.8739    4.0712
+
+                                     Covariance Matrix for the Wilcoxon Statistics                  
+
+                    age_group      60-64       65-69       70-74       75-79       80-84         85+
+                    ---------  ---------  ----------  ----------  ----------  ----------  ----------
+                    60-64      4051.0000   -828.0000   -990.0000   -848.0000   -778.0000   -607.0000
+                    65-69      -828.0000   6834.0000  -1850.0000  -1587.0000  -1446.0000  -1123.0000
+                    70-74      -990.0000  -1850.0000   7778.0000  -1894.0000  -1713.0000  -1331.0000
+                    75-79      -848.0000  -1587.0000  -1894.0000   6943.0000  -1474.0000  -1140.0000
+                    80-84      -778.0000  -1446.0000  -1713.0000  -1474.0000   6455.0000  -1044.0000
+                    85+        -607.0000  -1123.0000  -1331.0000  -1140.0000  -1044.0000   5245.0000
+
+                                              Test of Equality over Strata          
+
+                                    Test       Chi-Square        DF  Pr > Chi-Square
+                                    ---------  ----------  --------  ---------------
+                                    Log-Rank       2.7538         5           0.7379
+                                    Wilcoxon       0.9727         5           0.9647
+                                    -2Log(LR)      2.9438         5           0.7087
+
+
+                                                   The Jenner System               08:03 Monday, November 30, 2026    10
+
+                                                  The PHREG Procedure
+                                                   Model Information        
+
+                                           Data Set            HA.MYDEMENTIA
+                                           Dependent Variable  lenfol       
+                                           Censoring Variable  vital_d      
+                                           Censoring Value(s)  0            
+                                           Ties Handling       BRESLOW      
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+                                                Class Level Information                        
+
+                                                               Design Variables
+                        Class      Value                                                       
+                        ---------  ----------  --------  --------  --------  --------  --------
+                        sex        F                  1                                        
+                                   M                  0                                        
+                        age_group  60-64              0         0         0         0         0
+                                   65-69              1         0         0         0         0
+                                   70-74              0         1         0         0         0
+                                   75-79              0         0         1         0         0
+                                   80-84              0         0         0         1         0
+                                   85+                0         0         0         0         1
+                        type       AD                 1         0         0                    
+                                   LBD                0         1         0                    
+                                   VaD                0         0         1                    
+                                   all others         0         0         0                    
+
+                                   Summary of the Number of Event and Censored Values
+
+                                      Total     Event  Censored  Percent Censored
+                                   --------  --------  --------  ----------------
+                                         60        38        22             36.67
+
+                                                  Convergence Status              
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                  Model Fit Statistics             
+
+                                     Criterion  Without Covariates  With Covariates
+                                     ---------  ------------------  ---------------
+                                     -2 LOG L              231.676          224.005
+                                     AIC                   231.676          242.005
+                                     SBC                   231.676          256.743
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      7.6715         9      0.5676
+                                   Score                 6.8859         9      0.6490
+                                   Wald                  6.4036         9      0.6989
+
+                                                      Type 3 Tests                  
+
+                                    Effect           DF  Wald Chi-Square  Pr > ChiSq
+                                    ---------  --------  ---------------  ----------
+                                    sex               1           1.7823      0.1819
+                                    age_group         5           1.6095      0.9001
+                                    type              3           3.8412      0.2791
+
+                                        Analysis of Maximum Likelihood Estimates                                         
+
+Parameter                  DF  Estimate  Standard Error  Chi-Square  Pr > ChiSq  Hazard Ratio  95% Lower CL  95% Upper CL
+---------  --------  --------  --------  --------------  ----------  ----------  ------------  ------------  ------------
+sex        F                1   0.77484         0.58039      1.7823      0.1819         2.170         0.696         6.769
+age_group  65-69            1  -0.13616         0.63555      0.0459      0.8304         0.873         0.251         3.033
+age_group  70-74            1  -0.08257         0.59425      0.0193      0.8895         0.921         0.287         2.951
+age_group  75-79            1  -0.15926         0.66247      0.0578      0.8100         0.853         0.233         3.124
+age_group  80-84            1  -0.17795         0.60959      0.0852      0.7704         0.837         0.253         2.764
+age_group  85+              1  -1.01189         0.85450      1.4023      0.2363         0.364         0.068         1.940
+type       AD               1   0.01626         0.49915      0.0011      0.9740         1.016         0.382         2.704
+type       LBD              1  -0.94700         0.66354      2.0369      0.1535         0.388         0.106         1.424
+type       VaD              1   0.72544         0.75629      0.9201      0.3375         2.066         0.469         9.095
+
+
+                                                   The Jenner System               08:03 Monday, November 30, 2026    11
+
+                                                  The PHREG Procedure
+                                                   Model Information        
+
+                                           Data Set            HA.MYDEMENTIA
+                                           Dependent Variable  lenfol       
+                                           Censoring Variable  vital_d      
+                                           Censoring Value(s)  0            
+                                           Ties Handling       BRESLOW      
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+                                                Class Level Information                       
+
+                                                              Design Variables
+                         Class      Value                                                     
+                         ---------  --------  --------  --------  --------  --------  --------
+                         sex        F                1                                        
+                                    M                0                                        
+                         age_group  60-64            0         0         0         0         0
+                                    65-69            1         0         0         0         0
+                                    70-74            0         1         0         0         0
+                                    75-79            0         0         1         0         0
+                                    80-84            0         0         0         1         0
+                                    85+              0         0         0         0         1
+
+                                   Summary of the Number of Event and Censored Values
+
+                                      Total     Event  Censored  Percent Censored
+                                   --------  --------  --------  ----------------
+                                         60        38        22             36.67
+
+                                                  Convergence Status              
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                  Model Fit Statistics             
+
+                                     Criterion  Without Covariates  With Covariates
+                                     ---------  ------------------  ---------------
+                                     -2 LOG L              231.676          228.374
+                                     AIC                   231.676          240.374
+                                     SBC                   231.676          250.199
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      3.3024         6      0.7700
+                                   Score                 2.9433         6      0.8159
+                                   Wald                  2.7659         6      0.8376
+
+                                                      Type 3 Tests                  
+
+                                    Effect           DF  Wald Chi-Square  Pr > ChiSq
+                                    ---------  --------  ---------------  ----------
+                                    sex               1           0.1883      0.6643
+                                    age_group         5           2.5805      0.7643
+
+                                        Analysis of Maximum Likelihood Estimates                                         
+
+Parameter                  DF  Estimate  Standard Error  Chi-Square  Pr > ChiSq  Hazard Ratio  95% Lower CL  95% Upper CL
+---------  --------  --------  --------  --------------  ----------  ----------  ------------  ------------  ------------
+sex        F                1   0.16102         0.37106      0.1883      0.6643         1.175         0.568         2.431
+age_group  65-69            1  -0.31943         0.60316      0.2805      0.5964         0.727         0.223         2.370
+age_group  70-74            1  -0.19378         0.56477      0.1177      0.7315         0.824         0.272         2.492
+age_group  75-79            1  -0.56949         0.62754      0.8236      0.3641         0.566         0.165         1.936
+age_group  80-84            1  -0.32480         0.59056      0.3025      0.5823         0.723         0.227         2.299
+age_group  85+              1  -1.21019         0.83827      2.0842      0.1488         0.298         0.058         1.542
+
+
+                                                   The Jenner System               08:03 Monday, November 30, 2026    12
+
+                                                  The PHREG Procedure
+                                                   Model Information        
+
+                                           Data Set            HA.MYDEMENTIA
+                                           Dependent Variable  lenfol       
+                                           Censoring Variable  vital_d      
+                                           Censoring Value(s)  0            
+                                           Ties Handling       BRESLOW      
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+                                                Class Level Information                                        
+
+                                                                Design Variables
+         Class       Value                                                                                     
+         ----------  ----------  --------  --------  --------  --------  --------  --------  --------  --------
+         sex         F                  1                                                                      
+                     M                  0                                                                      
+         age_group   60-64              0         0         0         0         0                              
+                     65-69              1         0         0         0         0                              
+                     70-74              0         1         0         0         0                              
+                     75-79              0         0         1         0         0                              
+                     80-84              0         0         0         1         0                              
+                     85+                0         0         0         0         1                              
+         type        AD                 1         0         0                                                  
+                     LBD                0         1         0                                                  
+                     VaD                0         0         1                                                  
+                     all others         0         0         0                                                  
+         enter_year  2001               0         0         0         0         0         0         0         0
+                     2002               1         0         0         0         0         0         0         0
+                     2003               0         1         0         0         0         0         0         0
+                     2004               0         0         1         0         0         0         0         0
+                     2005               0         0         0         1         0         0         0         0
+                     2006               0         0         0         0         1         0         0         0
+                     2007               0         0         0         0         0         1         0         0
+                     2008               0         0         0         0         0         0         1         0
+                     2009               0         0         0         0         0         0         0         1
+
+                                   Summary of the Number of Event and Censored Values
+
+                                      Total     Event  Censored  Percent Censored
+                                   --------  --------  --------  ----------------
+                                         60        38        22             36.67
+
+                                                  Convergence Status              
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                  Model Fit Statistics             
+
+                                     Criterion  Without Covariates  With Covariates
+                                     ---------  ------------------  ---------------
+                                     -2 LOG L              231.676          220.862
+                                     AIC                   231.676          252.862
+                                     SBC                   231.676          279.063
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio     10.8143        16      0.8208
+                                   Score                10.6095        16      0.8329
+                                   Wald                  9.6636        16      0.8836
+
+                                                     Type 3 Tests                   
+
+                                   Effect            DF  Wald Chi-Square  Pr > ChiSq
+                                   ----------  --------  ---------------  ----------
+                                   sex                1           0.1754      0.6754
+                                   age_group          5           2.1313      0.8307
+                                   type               3           5.7060      0.1268
+                                   enter_year         7           3.1306      0.8727
+
+                                         Analysis of Maximum Likelihood Estimates                                         
+
+Parameter                   DF  Estimate  Standard Error  Chi-Square  Pr > ChiSq  Hazard Ratio  95% Lower CL  95% Upper CL
+----------  --------  --------  --------  --------------  ----------  ----------  ------------  ------------  ------------
+sex         F                1   0.57939         1.38347      0.1754      0.6754         1.785         0.119        26.868
+age_group   65-69            1  -0.03067         0.79025      0.0015      0.9690         0.970         0.206         4.564
+age_group   70-74            1  -0.28408         0.68972      0.1696      0.6804         0.753         0.195         2.909
+age_group   75-79            1  -0.11473         0.69485      0.0273      0.8689         0.892         0.228         3.480
+age_group   80-84            1  -0.21684         0.65509      0.1096      0.7406         0.805         0.223         2.907
+age_group   85+              1  -1.30386         1.02374      1.6221      0.2028         0.271         0.037         2.019
+type        AD               1  -0.40196         0.68025      0.3492      0.5546         0.669         0.176         2.538
+type        LBD              1  -1.82096         1.04209      3.0534      0.0806         0.162         0.021         1.248
+type        VaD              1   0.56915         0.92038      0.3824      0.5363         1.767         0.291        10.730
+enter_year  2002             1   0.93179         1.24628      0.5590      0.4547         2.539         0.221        29.208
+enter_year  2003             1   0.11717         1.19763      0.0096      0.9221         1.124         0.108        11.757
+enter_year  2004             1   0.20871         0.69468      0.0903      0.7638         1.232         0.316         4.808
+enter_year  2005             1   1.23839         1.20856      1.0500      0.3055         3.450         0.323        36.860
+enter_year  2006             1   0.20772         1.16274      0.0319      0.8582         1.231         0.126        12.021
+enter_year  2007             1   0.72979         0.86467      0.7124      0.3987         2.075         0.381        11.297
+enter_year  2008             1   0.21667         1.48355      0.0213      0.8839         1.242         0.068        22.746
+enter_year  2009             0         0               .           .           .             .             .             .
+
+
+                                                   The Jenner System               08:03 Monday, November 30, 2026    13
+
+                                                  The PHREG Procedure
+                                                   Model Information        
+
+                                           Data Set            HA.MYDEMENTIA
+                                           Dependent Variable  lenfol       
+                                           Censoring Variable  vital_d      
+                                           Censoring Value(s)  0            
+                                           Ties Handling       BRESLOW      
+
+                                         Number of Observations Read        60
+                                         Number of Observations Used        60
+
+                                                Class Level Information                                       
+
+                                                               Design Variables
+          Class       Value                                                                                   
+          ----------  --------  --------  --------  --------  --------  --------  --------  --------  --------
+          sex         F                1                                                                      
+                      M                0                                                                      
+          age_group   60-64            0         0         0         0         0                              
+                      65-69            1         0         0         0         0                              
+                      70-74            0         1         0         0         0                              
+                      75-79            0         0         1         0         0                              
+                      80-84            0         0         0         1         0                              
+                      85+              0         0         0         0         1                              
+          enter_year  2001             0         0         0         0         0         0         0         0
+                      2002             1         0         0         0         0         0         0         0
+                      2003             0         1         0         0         0         0         0         0
+                      2004             0         0         1         0         0         0         0         0
+                      2005             0         0         0         1         0         0         0         0
+                      2006             0         0         0         0         1         0         0         0
+                      2007             0         0         0         0         0         1         0         0
+                      2008             0         0         0         0         0         0         1         0
+                      2009             0         0         0         0         0         0         0         1
+
+                                   Summary of the Number of Event and Censored Values
+
+                                      Total     Event  Censored  Percent Censored
+                                   --------  --------  --------  ----------------
+                                         60        38        22             36.67
+
+                                                  Convergence Status              
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                  Model Fit Statistics             
+
+                                     Criterion  Without Covariates  With Covariates
+                                     ---------  ------------------  ---------------
+                                     -2 LOG L              231.676          227.008
+                                     AIC                   231.676          253.008
+                                     SBC                   231.676          274.297
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      4.6677        13      0.9818
+                                   Score                 4.3310        13      0.9871
+                                   Wald                  4.1031        13      0.9900
+
+                                                     Type 3 Tests                   
+
+                                   Effect            DF  Wald Chi-Square  Pr > ChiSq
+                                   ----------  --------  ---------------  ----------
+                                   sex                1           0.0078      0.9298
+                                   age_group          5           2.5115      0.7748
+                                   enter_year         7           1.3344      0.9875
+
+                                         Analysis of Maximum Likelihood Estimates                                         
+
+Parameter                   DF  Estimate  Standard Error  Chi-Square  Pr > ChiSq  Hazard Ratio  95% Lower CL  95% Upper CL
+----------  --------  --------  --------  --------------  ----------  ----------  ------------  ------------  ------------
+sex         F                1  -0.10185         1.15576      0.0078      0.9298         0.903         0.094         8.701
+age_group   65-69            1  -0.44451         0.72730      0.3735      0.5411         0.641         0.154         2.667
+age_group   70-74            1  -0.20448         0.68698      0.0886      0.7660         0.815         0.212         3.133
+age_group   75-79            1  -0.57153         0.68416      0.6979      0.4035         0.565         0.148         2.158
+age_group   80-84            1  -0.31856         0.65078      0.2396      0.6245         0.727         0.203         2.604
+age_group   85+              1  -1.43289         0.99077      2.0916      0.1481         0.239         0.034         1.664
+enter_year  2002             1   0.10940         1.15432      0.0090      0.9245         1.116         0.116        10.717
+enter_year  2003             1   0.36761         1.18808      0.0957      0.7570         1.444         0.141        14.823
+enter_year  2004             1  -0.16350         0.65274      0.0627      0.8022         0.849         0.236         3.052
+enter_year  2005             1   0.47294         1.12395      0.1771      0.6739         1.605         0.177        14.524
+enter_year  2006             1   0.52401         1.13916      0.2116      0.6455         1.689         0.181        15.748
+enter_year  2007             1   0.38937         0.76933      0.2561      0.6128         1.476         0.327         6.667
+enter_year  2008             1  -0.13291         1.43428      0.0086      0.9262         0.876         0.053        14.559
+enter_year  2009             0         0               .           .           .             .             .             .
+

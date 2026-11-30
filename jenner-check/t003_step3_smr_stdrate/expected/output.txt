@@ -1,0 +1,210 @@
+                                                   The Jenner System               08:03 Monday, November 30, 2026     1
+
+
+  -------- BY: year=2005 --------
+                                                 The STDRATE Procedure
+
+  Data Set:             HA.SMR_DEMENTIA
+  Reference Data Set:   HA.SMR_POPULATION
+  Method:               Indirect Standardization (SMR)
+  Statistic:            rate
+  Multiplier:           100000
+  Plots:                SMR
+
+  Population Statement
+    Event Variable:   deaths
+    Total Variable:   population
+
+  Reference Statement
+    Event Variable:   deaths
+    Total Variable:   population
+
+  Strata Statement
+    Stratum Variables:  age sex
+
+  Number of Strata:     6
+  Number of Groups:     1
+  Number of Observations: 6
+
+                  Crude Statistics
+  ------------------------------------------------------------
+  Population                 Events          Total      Rate/Risk
+  ------------------------------------------------------------
+  _ALL_                          27            213     12676.0563
+
+                  Indirectly Standardized Rates (SMR)
+  ------------------------------------------------------------
+  Group                    Observed     Expected        SMR     Std Rate   Standard Error            95% Normal CL
+  ------------------------------------------------------------
+  _ALL_                          27         6.52     4.1405   12676.0563           0.7968   (2.5787, 5.7022)
+
+                  Stratum-Level Rates
+  ------------------------------------------------------------
+  age/sex                  Events        Total         Rate
+  ------------------------------------------------------------
+  65-69/F                       3           27   11111.1111
+  65-69/M                       4           30   13333.3333
+  70-74/F                       4           34   11764.7059
+  70-74/M                       5           37   13513.5135
+  75-79/F                       5           41   12195.1220
+  75-79/M                       6           44   13636.3636
+
+
+  -------- BY: year=2006 --------
+                                                 The STDRATE Procedure
+
+  Data Set:             HA.SMR_DEMENTIA
+  Reference Data Set:   HA.SMR_POPULATION
+  Method:               Indirect Standardization (SMR)
+  Statistic:            rate
+  Multiplier:           100000
+  Plots:                SMR
+
+  Population Statement
+    Event Variable:   deaths
+    Total Variable:   population
+
+  Reference Statement
+    Event Variable:   deaths
+    Total Variable:   population
+
+  Strata Statement
+    Stratum Variables:  age sex
+
+  Number of Strata:     6
+  Number of Groups:     1
+  Number of Observations: 6
+
+                  Crude Statistics
+  ------------------------------------------------------------
+  Population                 Events          Total      Rate/Risk
+  ------------------------------------------------------------
+  _ALL_                          33            219     15068.4932
+
+                  Indirectly Standardized Rates (SMR)
+  ------------------------------------------------------------
+  Group                    Observed     Expected        SMR     Std Rate   Standard Error            95% Normal CL
+  ------------------------------------------------------------
+  _ALL_                          33         6.70     4.9268   15068.4932           0.8577   (3.2459, 6.6078)
+
+                  Stratum-Level Rates
+  ------------------------------------------------------------
+  age/sex                  Events        Total         Rate
+  ------------------------------------------------------------
+  65-69/F                       4           28   14285.7143
+  65-69/M                       5           31   16129.0323
+  70-74/F                       5           35   14285.7143
+  70-74/M                       6           38   15789.4737
+  75-79/F                       6           42   14285.7143
+  75-79/M                       7           45   15555.5556
+
+
+  -------- BY: year=2007 --------
+                                                 The STDRATE Procedure
+
+  Data Set:             HA.SMR_DEMENTIA
+  Reference Data Set:   HA.SMR_POPULATION
+  Method:               Indirect Standardization (SMR)
+  Statistic:            rate
+  Multiplier:           100000
+  Plots:                SMR
+
+  Population Statement
+    Event Variable:   deaths
+    Total Variable:   population
+
+  Reference Statement
+    Event Variable:   deaths
+    Total Variable:   population
+
+  Strata Statement
+    Stratum Variables:  age sex
+
+  Number of Strata:     6
+  Number of Groups:     1
+  Number of Observations: 6
+
+                  Crude Statistics
+  ------------------------------------------------------------
+  Population                 Events          Total      Rate/Risk
+  ------------------------------------------------------------
+  _ALL_                          39            225     17333.3333
+
+                  Indirectly Standardized Rates (SMR)
+  ------------------------------------------------------------
+  Group                    Observed     Expected        SMR     Std Rate   Standard Error            95% Normal CL
+  ------------------------------------------------------------
+  _ALL_                          39         6.88     5.6727   17333.3333           0.9084   (3.8924, 7.4531)
+
+                  Stratum-Level Rates
+  ------------------------------------------------------------
+  age/sex                  Events        Total         Rate
+  ------------------------------------------------------------
+  65-69/F                       5           29   17241.3793
+  65-69/M                       6           32   18750.0000
+  70-74/F                       6           36   16666.6667
+  70-74/M                       7           39   17948.7179
+  75-79/F                       7           43   16279.0698
+  75-79/M                       8           46   17391.3043
+
+
+                         Dementia population for SMR calculation WITHOUT adjusting person-years                        2
+                                                                                   08:03 Monday, November 30, 2026
+
+                                         Observed    Expected
+                          Obs    year     Events      Events       Smr       SmrLcl     SmrUcl
+
+                           1     2005       27         6.521     4.14047    2.57870    5.70223
+                           2     2006       33         6.698     4.92684    3.24587    6.60781
+                           3     2007       39         6.875     5.67273    3.89237    7.45309
+
+
+                                                   The Jenner System               08:03 Monday, November 30, 2026     3
+
+                                                 The STDRATE Procedure
+
+  Data Set:             HA.SMR_DEMENTIA
+  Reference Data Set:   HA.SMR_POPULATION
+  Method:               Indirect Standardization (SMR)
+  Statistic:            rate
+  Multiplier:           100000
+  Plots:                SMR
+
+  Population Statement
+    Event Variable:   deaths
+    Total Variable:   population
+
+  Reference Statement
+    Event Variable:   deaths
+    Total Variable:   population
+
+  Strata Statement
+    Stratum Variables:  age sex
+
+  Number of Strata:     6
+  Number of Groups:     1
+  Number of Observations: 18
+
+                  Crude Statistics
+  ------------------------------------------------------------
+  Population                 Events          Total      Rate/Risk
+  ------------------------------------------------------------
+  _ALL_                          99            657     15068.4932
+
+                  Indirectly Standardized Rates (SMR)
+  ------------------------------------------------------------
+  Group                    Observed     Expected        SMR     Std Rate   Standard Error            95% Normal CL
+  ------------------------------------------------------------
+  _ALL_                          99        20.09     4.9268   15068.4932           0.4952   (3.9563, 5.8974)
+
+                  Stratum-Level Rates
+  ------------------------------------------------------------
+  age/sex                  Events        Total         Rate
+  ------------------------------------------------------------
+  65-69/F                      12           84   14285.7143
+  65-69/M                      15           93   16129.0323
+  70-74/F                      15          105   14285.7143
+  70-74/M                      18          114   15789.4737
+  75-79/F                      18          126   14285.7143
+  75-79/M                      21          135   15555.5556
+
